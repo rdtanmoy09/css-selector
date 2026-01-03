@@ -1,0 +1,54 @@
+.you > p {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  font-size: 50px;
+  color: rgb(0, 0, 0);
+  border-radius: 30px;
+  border: 5px solid rgb(115, 255, 0);
+  background-color: rgb(0, 139, 12);
+  text-shadow: 5px 5px 10px black;
+}
+
+div article p {
+  color: red;
+  text-align: center;
+}
+div ol li {
+  color: rgba(255, 0, 149, 0.363);
+}
+.ami ol,
+.you ol {
+  font-size: 2rem;
+  border: 2px solid rgb(0, 238, 255);
+}
+
+.ami > p {
+  color: rgb(183, 0, 255);
+  text-align: center;
+}
+.ami li {
+  color: green;
+}
+.ami > div > p {
+  color: orangered;
+  text-align: center;
+}
+.ami#duck {
+  color: blue;
+}
+.ami > div > div > div p {
+  color: greenyellow;
+}
+.too {
+  color: rgba(0, 110, 255, 0.322);
+  border: 1px solid gold;
+  hr {
+    height: 0.75rem;
+    background-color: gold;
+  }
+}
+.too li {
+  color: green;
+}
